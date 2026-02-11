@@ -1,52 +1,74 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Countdown</title>
-<style>
+  <meta charset="UTF-8">
+  <title>A Quiet Note of Appreciation</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+
+  <style>
     body {
-        margin: 0;
-        height: 100vh;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        background: linear-gradient(180deg, #001a33, #003366);
-        font-family: Arial, sans-serif;
-        color: #66e0ff;
-        font-size: 3rem;
-        text-shadow: 0 0 10px #33ccff;
+      font-family: Georgia, serif;
+      background: #f7f5f7;
+      color: #2b2b2b;
+      padding: 40px 20px;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+      text-align: center;
     }
-</style>
+
+    .rose {
+      font-size: 42px;
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      font-weight: normal;
+      margin-bottom: 18px;
+      letter-spacing: 0.03em;
+    }
+
+    p {
+      margin-bottom: 18px;
+    }
+
+    .closing {
+      margin-top: 30px;
+    }
+
+    .signature {
+      font-family: 'Parisienne', cursive;
+      font-size: 40px;
+      display: inline-block;
+      margin-top: 6px;
+    }
+
+    /* Bone styling */
+    .bone {
+      font-size: 32px;
+      margin-top: 40px;
+    }
+  </style>
 </head>
+
 <body>
 
-<div id="timer"></div>
+  <div class="rose">🌹</div>
 
-<script>
-    const target = new Date("January 20, 2029 12:00:00 EST").getTime();
-    const timerEl = document.getElementById("timer");
+  <h2>A quiet note of appreciation</h2>
 
-    function updateCountdown() {
-        const now = Date.now();
-        const diff = target - now;
+  <p>
+    Thank you for your time and consideration.<br>
+    I appreciated the opportunity to speak with you and to learn more about the work you do.
+  </p>
 
-        if (diff <= 0) {
-            timerEl.textContent = "TIME'S UP!";
-            return;
-        }
+  <div class="closing">
+    With appreciation,<br>
+    <span class="signature">Sarah</span>
+  </div>
 
-        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-        const minutes = Math.floor((diff / (1000 * 60)) % 60);
-        const seconds = Math.floor((diff / 1000) % 60);
-
-        timerEl.textContent =
-            `${days} days ${hours} hours ${minutes} minutes ${seconds} seconds`;
-    }
-
-    setInterval(updateCountdown, 1000);
-    updateCountdown();
-</script>
+  <div class="bone">🦴</div>
 
 </body>
 </html>
